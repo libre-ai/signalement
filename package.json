@@ -17,7 +17,7 @@
     "fast-uri": "4.2.3"
   },
   "devDependencies": {
-    "@libre-ai/governance": "github:libre-ai/project-governance#fb4a20fa7b0cd0eef76b59c55e22d6e73817bcd7",
+    "@libre-ai/governance": "github:libre-ai/project-governance#9e4057134888ab08408b68e9f4efa887c6589ce9",
     "@biomejs/biome": "2.5.3",
     "@types/bun": "1.3.14",
     "ajv": "8.20.0",
